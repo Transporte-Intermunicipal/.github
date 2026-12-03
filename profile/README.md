@@ -19,7 +19,7 @@
 | Repositorio | Descripción | Tecnologías |
 |---|---|---|
 | [`Trans-Inter-backend`](https://github.com/Transporte-Intermunicipal/Trans-Inter-backend) | API REST, lógica de negocio y migraciones de base de datos | FastAPI, SQLAlchemy, Alembic |
-| [`Trans-Inter-frontend`](https://github.com/Transporte-Intermunicipal/Trans-Inter-frontend) | Aplicación web (SPA) para pasajeros y administración | React 18, Vite, React Router v6, Zustand, Tailwind CSS |
+| [`Trans-Inter-frontend`](https://github.com/Transporte-Intermunicipal/Trans-Inter-frontend) | Aplicación web (SPA) para pasajeros y administración | React 19, Vite 8, React Router 7, Zustand 5, Tailwind CSS 4, Oxlint |
 | [`Trans-Inter-infra`](https://github.com/Transporte-Intermunicipal/Trans-Inter-infra) | Docker Compose, variables de entorno y entorno local unificado | Docker, PostgreSQL |
 
 ## Stack tecnológico
